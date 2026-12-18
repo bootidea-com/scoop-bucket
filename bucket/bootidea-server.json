@@ -1,0 +1,14 @@
+{
+    "version": "0.1.0-snapshot.20261216.4322bca",
+    "description": "Local-first private cloud. One program serves the API and the web console.",
+    "homepage": "https://www.bootidea.com",
+    "license": "Proprietary",
+    "notes": "Data is stored in %USERPROFILE%\\.homeworld. Open a new terminal, then run: bootidea-server -addr 127.0.0.1:8787. Open http://127.0.0.1:8787/ . The console is at http://127.0.0.1:8787/app/ .",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bootidea-com/bootidea-release/releases/download/server-snapshot/bootidea-server-windows-amd64.exe#/bootidea-server.exe",
+            "hash": "c21950a3c418bf3b3cbbdada841c3fca9ffa6c9b9a8fcab15dc9c0cb1813c32b"
+        }
+    },
+    "bin": "bootidea-server.exe"
+}
